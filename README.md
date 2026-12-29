@@ -1,4 +1,4 @@
-# CodeAlpha-Education-Analytics
+i# CodeAlpha-Education-Analytics
 Education Analytics Dashboard using Power BI
 CodeAlpha – Education Analytics
 
@@ -30,8 +30,7 @@ Task 4 – HR Analytics
 Repository Contents
 
 - Datasets
-- Power BI Dashboard Files (.pbix)
-- Project Reports (if applicable)
+- Power BI Dashboard Files 
 
 Internship
 
