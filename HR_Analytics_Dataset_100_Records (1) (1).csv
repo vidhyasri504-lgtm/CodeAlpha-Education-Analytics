@@ -1,0 +1,101 @@
+Employee_ID,Department,Gender,Age,Job_Role,Joining_Date,Salary_INR,Satisfaction_Score_1_to_5,Performance_Rating_1_to_5,Attrition
+E001,IT,Male,28,Developer,2021-07-03,45000,1,5,Yes
+E002,Sales,Female,23,Sales Executive,2021-06-14,30400,5,1,No
+E003,Marketing,Female,35,Content Specialist,2025-08-10,43600,1,2,No
+E004,Finance,Female,27,Financial Analyst,2022-10-10,35100,4,1,No
+E005,Finance,Male,46,Finance Executive,2019-06-27,56600,5,1,No
+E006,Sales,Male,47,Sales Executive,2025-12-08,47500,2,1,Yes
+E007,HR,Female,48,HR Executive,2021-08-11,45000,3,4,No
+E008,Finance,Male,32,Accountant,2021-05-08,42500,1,5,No
+E009,Marketing,Female,26,Digital Marketer,2024-03-08,33700,5,2,No
+E010,IT,Female,46,Tester,2022-07-16,54800,1,2,No
+E011,Marketing,Male,27,Digital Marketer,2024-08-06,39500,4,2,No
+E012,HR,Male,44,HR Manager,2025-07-22,50900,5,4,No
+E013,HR,Male,23,HR Manager,2019-07-12,29400,2,4,No
+E014,Sales,Male,37,Sales Analyst,2021-10-26,44600,1,1,No
+E015,Marketing,Male,24,Content Specialist,2022-04-17,31500,4,1,No
+E016,Finance,Female,37,Finance Executive,2020-03-11,46600,5,5,No
+E017,Finance,Female,40,Accountant,2022-08-20,45400,1,3,No
+E018,Finance,Female,28,Accountant,2025-05-12,35500,4,1,No
+E019,Marketing,Female,42,Marketing Executive,2024-04-30,45800,3,5,No
+E020,Sales,Female,43,Sales Executive,2022-06-30,46000,3,4,No
+E021,Sales,Female,28,Sales Executive,2019-09-20,29900,5,5,No
+E022,HR,Female,43,Recruiter,2019-08-30,41100,1,3,Yes
+E023,HR,Male,27,HR Executive,2025-01-17,36300,5,5,No
+E024,Sales,Female,24,Sales Analyst,2020-02-02,31000,3,4,No
+E025,IT,Female,33,Developer,2022-10-21,43700,2,2,No
+E026,HR,Female,29,HR Executive,2024-03-09,39200,1,4,No
+E027,Marketing,Female,41,Marketing Executive,2025-01-23,46100,1,2,Yes
+E028,Sales,Female,48,Sales Analyst,2023-07-01,40700,4,1,No
+E029,Finance,Male,34,Financial Analyst,2025-03-26,47800,4,2,No
+E030,HR,Female,44,Recruiter,2022-07-08,39600,5,4,No
+E031,Marketing,Female,37,Marketing Executive,2019-11-25,38100,5,1,No
+E032,HR,Female,49,HR Executive,2025-05-22,49300,5,1,No
+E033,Sales,Male,50,Sales Manager,2021-12-04,48000,3,2,No
+E034,HR,Male,35,HR Manager,2022-07-19,47000,1,1,No
+E035,Marketing,Female,38,Marketing Executive,2021-05-23,43100,2,3,No
+E036,HR,Male,26,HR Executive,2023-11-30,36700,3,5,No
+E037,Marketing,Male,50,Marketing Executive,2020-02-29,46600,1,1,No
+E038,HR,Male,40,HR Executive,2021-05-12,46300,2,3,No
+E039,Finance,Female,41,Accountant,2023-10-01,44200,1,3,No
+E040,Finance,Male,38,Accountant,2023-10-18,44500,1,1,No
+E041,HR,Female,47,HR Manager,2023-02-21,52300,2,4,Yes
+E042,Finance,Female,49,Financial Analyst,2023-01-05,53600,2,1,No
+E043,Marketing,Female,50,Content Specialist,2021-08-27,52900,2,4,Yes
+E044,Finance,Female,29,Financial Analyst,2020-10-14,38800,4,1,No
+E045,HR,Male,32,Recruiter,2022-06-04,35600,1,2,No
+E046,Finance,Male,32,Accountant,2024-09-17,44300,5,3,No
+E047,IT,Female,39,Data Analyst,2021-12-23,45200,5,4,No
+E048,Finance,Female,33,Financial Analyst,2025-06-19,40200,1,4,Yes
+E049,Marketing,Female,32,Digital Marketer,2023-11-02,41700,3,5,No
+E050,IT,Male,42,Data Analyst,2023-07-31,52300,3,5,Yes
+E051,Sales,Male,42,Sales Manager,2020-12-13,46800,3,4,No
+E052,IT,Male,27,Data Analyst,2023-10-27,44700,3,4,No
+E053,HR,Male,46,HR Manager,2020-11-26,48600,3,5,No
+E054,Marketing,Female,47,Content Specialist,2021-08-20,52500,2,2,Yes
+E055,IT,Male,40,Tester,2019-10-26,52300,5,2,No
+E056,Sales,Male,28,Sales Analyst,2020-08-27,36500,1,1,No
+E057,HR,Male,22,Recruiter,2025-04-02,35100,1,4,Yes
+E058,Sales,Male,45,Sales Manager,2023-12-18,51200,5,4,No
+E059,Marketing,Female,44,Content Specialist,2024-04-28,46900,2,3,No
+E060,Marketing,Female,29,Content Specialist,2023-12-07,38200,3,2,No
+E061,Finance,Female,25,Finance Executive,2020-09-09,36600,2,2,Yes
+E062,Sales,Male,34,Sales Analyst,2019-09-13,39700,4,4,No
+E063,Marketing,Female,48,Digital Marketer,2025-06-16,50600,1,3,Yes
+E064,Sales,Female,36,Sales Analyst,2021-06-17,38200,4,1,No
+E065,Sales,Female,47,Sales Manager,2024-03-29,44800,5,1,No
+E066,Marketing,Female,23,Digital Marketer,2023-10-22,36200,4,2,Yes
+E067,Sales,Female,35,Sales Analyst,2022-08-31,40600,4,3,No
+E068,Sales,Female,36,Sales Analyst,2019-03-21,42700,1,3,Yes
+E069,IT,Female,28,Developer,2021-03-27,43700,2,2,Yes
+E070,IT,Male,43,Tester,2021-11-15,57600,2,5,No
+E071,IT,Male,24,Tester,2025-06-28,44100,3,5,No
+E072,Sales,Female,23,Sales Analyst,2025-08-22,33500,2,1,No
+E073,Finance,Female,46,Finance Executive,2025-05-07,53800,3,5,No
+E074,Finance,Male,21,Accountant,2023-09-17,31900,4,3,No
+E075,Sales,Female,34,Sales Manager,2020-12-22,40600,3,5,No
+E076,Marketing,Male,34,Content Specialist,2025-08-23,38900,2,1,Yes
+E077,Sales,Male,39,Sales Executive,2025-11-04,43300,3,1,No
+E078,Finance,Male,27,Accountant,2022-12-24,37600,3,5,No
+E079,Finance,Female,37,Finance Executive,2021-02-21,41700,4,4,No
+E080,HR,Male,41,HR Manager,2024-07-03,48100,1,1,Yes
+E081,Sales,Female,30,Sales Manager,2025-07-10,35100,5,5,No
+E082,Marketing,Male,43,Content Specialist,2024-02-02,44500,3,2,Yes
+E083,HR,Female,44,HR Executive,2025-01-03,53100,2,2,Yes
+E084,Sales,Male,24,Sales Analyst,2021-03-06,28800,3,2,No
+E085,Marketing,Male,22,Marketing Executive,2019-08-12,31200,2,4,Yes
+E086,IT,Male,36,Data Analyst,2023-12-10,46600,1,3,No
+E087,Sales,Female,33,Sales Executive,2024-07-07,36200,1,2,Yes
+E088,Marketing,Female,28,Content Specialist,2020-04-30,39800,4,5,No
+E089,Marketing,Male,35,Marketing Executive,2023-12-19,44200,5,4,No
+E090,Marketing,Female,45,Marketing Executive,2021-05-01,49400,3,1,Yes
+E091,HR,Female,26,HR Manager,2019-01-11,34200,5,4,No
+E092,HR,Male,43,HR Executive,2024-02-03,44400,2,3,No
+E093,Marketing,Female,34,Digital Marketer,2020-04-15,40000,2,3,No
+E094,IT,Female,46,Developer,2022-06-13,61200,5,3,No
+E095,Sales,Male,43,Sales Manager,2023-07-07,43200,5,4,No
+E096,Marketing,Male,44,Marketing Executive,2022-08-13,48700,1,1,Yes
+E097,Marketing,Female,45,Digital Marketer,2022-01-08,47400,2,4,No
+E098,Sales,Female,39,Sales Analyst,2023-11-21,46500,4,1,No
+E099,Sales,Male,42,Sales Analyst,2020-03-04,39900,4,4,No
+E100,Sales,Female,35,Sales Manager,2019-12-27,36300,3,1,No
