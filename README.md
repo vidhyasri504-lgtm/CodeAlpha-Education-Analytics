@@ -21,7 +21,7 @@ Task 2 – Education Analytics
 - Created an interactive Power BI dashboard.
 - Visualized important insights using charts and graphs.
 
-Task 4 – Data Analysis
+Task 4 – HR Analytics
 
 - Dataset used for analysis.
 - Created an interactive dashboard.
